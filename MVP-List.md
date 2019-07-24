@@ -7,11 +7,11 @@ Photogram, an Instagram clone, is a social media application that allows users t
 ## 2. New account creation, login, and guest/demo login
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (creating photoPosts & likes)
+* Users can't use certain features without logging in (creating photoposts & likes)
 ## 3. PhotoPost 
 * Logged in users can create photoposts
 * Users can view a list photoposts
-* Logged in users can edit existing photoPosts
+* Logged in users can edit existing photoposts
 ## 4. Likes 
 * Logged in users can 'like' photoposts
 * The like count is displayed for each photopost
