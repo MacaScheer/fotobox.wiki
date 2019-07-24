@@ -1,6 +1,6 @@
 # MVP LIST
 
-**MVP List**
+
 Photogram, an Instagram clone, is a social media application that allows users to publicly share photographs and text that can be viewed and liked by other users. 
 
 ## 1. Hosting on Heroku 
