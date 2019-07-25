@@ -20,3 +20,8 @@
 ### likes
 * POST /api/photoPosts/:photoPost_id/likes - like a photoPost
 * DELETE /api/photoPosts/:photoPost_id/likes - unlike a photoPost
+
+### comments
+* POST /api/photoPosts/:photoPost_id/comment - create a comment
+* PATCH /api/photoPosts/:photoPost_id/comment/:id - edit a comment
+* DELETE api/photoPosts/:photoPost_id/comment/:id - delete a comment
