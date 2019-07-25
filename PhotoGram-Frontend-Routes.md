@@ -1,5 +1,3 @@
-# Frontend Routes
-
   * Root
     * NavBar
     * (main component)
