@@ -29,3 +29,4 @@ Following routes are defined in App, and render components between NavBar and Fo
 
 *       /photoPosts/:postId/edit
         PhotoPostEdit
+
