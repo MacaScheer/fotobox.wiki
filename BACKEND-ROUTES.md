@@ -17,6 +17,6 @@
 * POST /api/photoPosts - creates a photoPost
 * PATCH /api/photoPosts/:id - edit a photoPost
 * DELETE /api/photoPosts/:id - remove a photoPost
-likes
+### likes
 * POST /api/photoPosts/:photoPost_id/likes - like a photoPost
 * DELETE /api/photoPosts/:photoPost_id/likes - unlike a photoPost
