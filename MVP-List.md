@@ -13,7 +13,7 @@ A social media application that allows users to publicly share photographs and t
 ## 4. Likes (2 days)
 * Logged in users can 'like' posts
 * The like count is displayed for each post
-## 5. Dashboard and Profile **
+## 5. Dashboard and Profile 
 * Users have a private dashboard of other user's posts
 * Users have a public profile of their own posts
 ## 6. Search Users (4 days)
