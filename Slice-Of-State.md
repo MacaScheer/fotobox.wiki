@@ -1,6 +1,6 @@
     {
     entities: {
-        photoPosts: {
+        posts: {
             1: {
                 id: 3,
                 photoUrl: "https://instagram.fsavp/cb2ad05a88d90bb232f0fb57a580/",
@@ -40,7 +40,7 @@
                 followingIds: [45, 57, 7]
             }
         },
-        photoLikes: {
+        likes: {
             11: {
                 likerId: 34,
                 postId: 12,
