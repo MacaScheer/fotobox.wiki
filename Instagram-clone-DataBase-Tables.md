@@ -15,7 +15,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-## **PhotoPosts**
+## **Posts**
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -29,20 +29,20 @@
 * author_id references users
 * index on author_id
 
-## **PhotoLikes**
+## **Likes**
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
 | user_id       | integer   | not null, indexed, foreign key |
-| photo_post_id | string    | not null, indexed, foreign key |
+| post_id       | string    | not null, indexed, foreign key |
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
 
 * user_id references users
-* photo_post_id references photo_post
-* index on [photo_post_id, user_id], unique: true
+* post_id references photo_post
+* index on [post_id, user_id], unique: true
 
-## **Messages**
+## **Comments**
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
