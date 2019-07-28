@@ -1,27 +1,24 @@
-# Backend Routes
-
 ## HTML
 * GET / StaticPagesController#root
 
 ## API Endpoints
 ### users
-* GET /api/users - returns the user information of displayed user photoPosts, user search feature, and followed users
+* GET /api/users - returns the user information of displayed user posts, user search feature, and followed users
 * POST /api/users - sign up
 
 ### session
 * POST /api/session - log in
 * DELETE /api/session - log out
-### photoPosts
-* GET /api/photoPosts - returns relevant photoPosts (filtered by data/params)
-* GET /api/photoPosts/:id - returns photoPost
-* POST /api/photoPosts - creates a photoPost
-* PATCH /api/photoPosts/:id - edit a photoPost
-* DELETE /api/photoPosts/:id - remove a photoPost
+### posts
+* GET /api/posts - returns relevant posts (filtered by data/params)
+* GET /api/posts/:id - returns post
+* POST /api/posts - creates a post
+* PATCH /api/posts/:id - edit caption of post
+* DELETE /api/posts/:id - remove a post
 ### likes
-* POST /api/photoPosts/:photoPost_id/likes - like a photoPost
-* DELETE /api/photoPosts/:photoPost_id/likes - unlike a photoPost
+* POST /api/posts/:post_id/likes - like a post
+* DELETE /api/posts/:post_id/likes - unlike a post
 
 ### comments
-* POST /api/photoPosts/:photoPost_id/comment - create a comment
-* PATCH /api/photoPosts/:photoPost_id/comment/:id - edit a comment
-* DELETE api/photoPosts/:photoPost_id/comment/:id - delete a comment
+* POST /api/posts/:post_id/comment - create a comment
+* DELETE api/posts/:post_id/comment/:id - delete a comment
