@@ -45,7 +45,7 @@
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, primary key          |
 | from_user_id | integer   | not null, indexed, foreign key |
-| to_user_id   | string    | not null, indexed, foreign key |
+| post_id      | string    | not null, indexed, foreign key |
 | body         | string    | not null                       |
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
