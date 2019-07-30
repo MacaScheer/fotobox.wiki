@@ -1,1 +1,1 @@
-Welcome to the Instagram clone wiki!
+# **Welcome to the Foto-Box wiki!**
